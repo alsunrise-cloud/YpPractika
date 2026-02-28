@@ -1,0 +1,15 @@
+C:\Users\Sun\source\YpPractika\YpPractika\obj\Debug\YpPractika.csproj.AssemblyReference.cache
+C:\Users\Sun\source\YpPractika\YpPractika\obj\Debug\YpPractika.Properties.Resources.resources
+C:\Users\Sun\source\YpPractika\YpPractika\obj\Debug\YpPractika.csproj.GenerateResource.cache
+C:\Users\Sun\source\YpPractika\YpPractika\obj\Debug\YpPractika.csproj.CoreCompileInputs.cache
+C:\Users\Sun\source\YpPractika\YpPractika\obj\Debug\YpPractika.Form1.resources
+C:\Users\Sun\source\YpPractika\YpPractika\bin\Debug\YpPractika.exe.config
+C:\Users\Sun\source\YpPractika\YpPractika\bin\Debug\YpPractika.exe
+C:\Users\Sun\source\YpPractika\YpPractika\bin\Debug\YpPractika.pdb
+C:\Users\Sun\source\YpPractika\YpPractika\obj\Debug\YpPractika.exe
+C:\Users\Sun\source\YpPractika\YpPractika\obj\Debug\YpPractika.pdb
+C:\Users\Sun\source\YpPractika\YpPractika\obj\Debug\YpPractika.Form2.resources
+C:\Users\Sun\source\YpPractika\YpPractika\bin\Debug\System.Data.SQLite.dll
+C:\Users\Sun\source\YpPractika\YpPractika\obj\Debug\YpPractika.csproj.Up2Date
+C:\Users\Sun\source\YpPractika\YpPractika\obj\Debug\YpPractika.Form3.resources
+C:\Users\Sun\source\YpPractika\YpPractika\obj\Debug\YpPractika.exe.config

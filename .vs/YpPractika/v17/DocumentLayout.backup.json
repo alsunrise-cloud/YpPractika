@@ -1,0 +1,186 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sun\\source\\YpPractika\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{168EA63B-5F18-47CD-B98B-ED8F1E93E346}|YpPractika\\YpPractika.csproj|c:\\users\\sun\\source\\yppractika\\yppractika\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{168EA63B-5F18-47CD-B98B-ED8F1E93E346}|YpPractika\\YpPractika.csproj|solutionrelative:yppractika\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{168EA63B-5F18-47CD-B98B-ED8F1E93E346}|YpPractika\\YpPractika.csproj|C:\\Users\\Sun\\source\\YpPractika\\yppractika\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{168EA63B-5F18-47CD-B98B-ED8F1E93E346}|YpPractika\\YpPractika.csproj|solutionrelative:yppractika\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{168EA63B-5F18-47CD-B98B-ED8F1E93E346}|YpPractika\\YpPractika.csproj|C:\\Users\\Sun\\source\\YpPractika\\yppractika\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{168EA63B-5F18-47CD-B98B-ED8F1E93E346}|YpPractika\\YpPractika.csproj|solutionrelative:yppractika\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{168EA63B-5F18-47CD-B98B-ED8F1E93E346}|YpPractika\\YpPractika.csproj|C:\\Users\\Sun\\source\\YpPractika\\yppractika\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{168EA63B-5F18-47CD-B98B-ED8F1E93E346}|YpPractika\\YpPractika.csproj|solutionrelative:yppractika\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{168EA63B-5F18-47CD-B98B-ED8F1E93E346}|YpPractika\\YpPractika.csproj|C:\\Users\\Sun\\source\\YpPractika\\yppractika\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{168EA63B-5F18-47CD-B98B-ED8F1E93E346}|YpPractika\\YpPractika.csproj|solutionrelative:yppractika\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{168EA63B-5F18-47CD-B98B-ED8F1E93E346}|YpPractika\\YpPractika.csproj|C:\\Users\\Sun\\source\\YpPractika\\yppractika\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{168EA63B-5F18-47CD-B98B-ED8F1E93E346}|YpPractika\\YpPractika.csproj|solutionrelative:yppractika\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{168EA63B-5F18-47CD-B98B-ED8F1E93E346}|YpPractika\\YpPractika.csproj|C:\\Users\\Sun\\source\\YpPractika\\yppractika\\productcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{168EA63B-5F18-47CD-B98B-ED8F1E93E346}|YpPractika\\YpPractika.csproj|solutionrelative:yppractika\\productcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{168EA63B-5F18-47CD-B98B-ED8F1E93E346}|YpPractika\\YpPractika.csproj|C:\\Users\\Sun\\source\\YpPractika\\yppractika\\form3.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{168EA63B-5F18-47CD-B98B-ED8F1E93E346}|YpPractika\\YpPractika.csproj|solutionrelative:yppractika\\form3.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{168EA63B-5F18-47CD-B98B-ED8F1E93E346}|YpPractika\\YpPractika.csproj|C:\\Users\\Sun\\source\\YpPractika\\yppractika\\form2.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{168EA63B-5F18-47CD-B98B-ED8F1E93E346}|YpPractika\\YpPractika.csproj|solutionrelative:yppractika\\form2.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{168EA63B-5F18-47CD-B98B-ED8F1E93E346}|YpPractika\\YpPractika.csproj|C:\\Users\\Sun\\source\\YpPractika\\yppractika\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{168EA63B-5F18-47CD-B98B-ED8F1E93E346}|YpPractika\\YpPractika.csproj|solutionrelative:yppractika\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{f37f5141-198e-4181-9582-7b026ee8f915}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form3.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Sun\\source\\YpPractika\\YpPractika\\Form3.Designer.cs",
+              "RelativeDocumentMoniker": "YpPractika\\Form3.Designer.cs",
+              "ToolTip": "C:\\Users\\Sun\\source\\YpPractika\\YpPractika\\Form3.Designer.cs",
+              "RelativeToolTip": "YpPractika\\Form3.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T14:26:25.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form2.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Sun\\source\\YpPractika\\YpPractika\\Form2.Designer.cs",
+              "RelativeDocumentMoniker": "YpPractika\\Form2.Designer.cs",
+              "ToolTip": "C:\\Users\\Sun\\source\\YpPractika\\YpPractika\\Form2.Designer.cs",
+              "RelativeToolTip": "YpPractika\\Form2.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T14:26:17.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Sun\\source\\YpPractika\\YpPractika\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "YpPractika\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Sun\\source\\YpPractika\\YpPractika\\Form1.Designer.cs",
+              "RelativeToolTip": "YpPractika\\Form1.Designer.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAADwv1EAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T14:19:59.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Sun\\source\\YpPractika\\YpPractika\\Form1.cs",
+              "RelativeDocumentMoniker": "YpPractika\\Form1.cs",
+              "ToolTip": "C:\\Users\\Sun\\source\\YpPractika\\YpPractika\\Form1.cs",
+              "RelativeToolTip": "YpPractika\\Form1.cs",
+              "ViewState": "AgIAAOMAAAAAAAAAAAAkwAYBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T13:58:26.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\Sun\\source\\YpPractika\\YpPractika\\Form2.cs",
+              "RelativeDocumentMoniker": "YpPractika\\Form2.cs",
+              "ToolTip": "C:\\Users\\Sun\\source\\YpPractika\\YpPractika\\Form2.cs",
+              "RelativeToolTip": "YpPractika\\Form2.cs",
+              "ViewState": "AgIAAFoBAAAAAAAAAAAAAHgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T13:58:24.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Users\\Sun\\source\\YpPractika\\YpPractika\\Form3.cs",
+              "RelativeDocumentMoniker": "YpPractika\\Form3.cs",
+              "ToolTip": "C:\\Users\\Sun\\source\\YpPractika\\YpPractika\\Form3.cs",
+              "RelativeToolTip": "YpPractika\\Form3.cs",
+              "ViewState": "AgIAAB8CAAAAAAAAAADwv0YCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T13:58:23.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Sun\\source\\YpPractika\\YpPractika\\Form3.cs",
+              "RelativeDocumentMoniker": "YpPractika\\Form3.cs",
+              "ToolTip": "C:\\Users\\Sun\\source\\YpPractika\\YpPractika\\Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "YpPractika\\Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T13:58:17.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Sun\\source\\YpPractika\\YpPractika\\Form2.cs",
+              "RelativeDocumentMoniker": "YpPractika\\Form2.cs",
+              "ToolTip": "C:\\Users\\Sun\\source\\YpPractika\\YpPractika\\Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "YpPractika\\Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T13:58:09.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Sun\\source\\YpPractika\\YpPractika\\Form1.cs",
+              "RelativeDocumentMoniker": "YpPractika\\Form1.cs",
+              "ToolTip": "C:\\Users\\Sun\\source\\YpPractika\\YpPractika\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "YpPractika\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T13:58:03.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductCard.cs",
+              "DocumentMoniker": "C:\\Users\\Sun\\source\\YpPractika\\YpPractika\\ProductCard.cs",
+              "RelativeDocumentMoniker": "YpPractika\\ProductCard.cs",
+              "ToolTip": "C:\\Users\\Sun\\source\\YpPractika\\YpPractika\\ProductCard.cs",
+              "RelativeToolTip": "YpPractika\\ProductCard.cs",
+              "ViewState": "AgIAAL4AAAAAAAAAAADwv+UAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T23:08:00.637Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
